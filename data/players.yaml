@@ -4408,6 +4408,8 @@
     - https://www.twitch.tv/gabiaoe_
   youtube:
     - http://www.youtube.com/channel/UCMDHXZQfNzVO_1XPBmvIWfQ
+  youtube_live:
+    - http://www.youtube.com/channel/UCMDHXZQfNzVO_1XPBmvIWfQ/live
   aoeelo: 782
   id: 280
   team: 41
