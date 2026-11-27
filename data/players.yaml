@@ -4412,7 +4412,7 @@
     - http://www.youtube.com/channel/UCMDHXZQfNzVO_1XPBmvIWfQ/live
   aoeelo: 782
   id: 280
-  team: 41
+  team: 53
 - name: Lucky Rox
   country: ar
   platforms:
@@ -7691,6 +7691,7 @@
       - '1284176'
       - '3213131'
       - '16389266'
+      - '19624025'
   liquipedia: Nixishin
   id: 592
   aoeelo: 1263
@@ -8411,6 +8412,7 @@
     - https://www.twitch.tv/thunderboltxaoc
   aoeelo: 1203
   liquipedia: ThunderboltX
+  team: 15
 - name: mratin
   country: se
   platforms:
@@ -9093,6 +9095,7 @@
   kick:
     - https://kick.com/zankokuaoe
   id: 772
+  team: 15
 - name: Mymy
   country: cn
   platforms:
